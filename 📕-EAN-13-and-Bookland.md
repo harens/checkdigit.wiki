@@ -4,4 +4,4 @@ EAN-13 is the most commonly used standard of the [European Article Number](https
 
 An EAN code that begins with _978_ is known as a [Bookland EAN Code](https://www.isbn-us.com/isbn-barcodes-breakdown-bookland-ean-barcode/).
 
-Both EAN-13 and Bookland codes are calculated in the same way as ISBN-13, and so the same functions can be used. Check the [ISBN documentation](https://github.com/harens/checkdigit/wiki/📖-ISBN) for details on how to use them.
+Both EAN-13 and Bookland codes are __calculated in the same way as ISBN-13__, and so the same functions can be used. Check the [ISBN documentation](https://github.com/harens/checkdigit/wiki/📖-ISBN) for details on how to use them.
