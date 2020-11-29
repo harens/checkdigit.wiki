@@ -58,7 +58,7 @@ False
 
 ### ISBN-13
 
-It is useful to note that __the following functions can also be used for EAN-13 and Bookland-13__ codes (_see [here](https://www.barcoding.com/blog/bookland-13-ean-13-and-isbn-numbers-one-in-the-same/) for more details_)
+It is useful to note that __the following functions can also be used for EAN-13 and Bookland-13__ codes (_see [here](https://www.barcoding.com/blog/bookland-13-ean-13-and-isbn-numbers-one-in-the-same/) for more details_).
 
 #### calculate13
 
