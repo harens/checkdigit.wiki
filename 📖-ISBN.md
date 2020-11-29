@@ -58,6 +58,8 @@ False
 
 ### ISBN-13
 
+It is useful to note that __the following functions can also be used for EAN-13 and Bookland-13__ codes (_see [here](https://www.barcoding.com/blog/bookland-13-ean-13-and-isbn-numbers-one-in-the-same/) for more details_)
+
 #### calculate13
 
 Calculates ISBN-13 Check Digits. It takes a string of 12 characters as input, and returns a string representing the missing check digit.
