@@ -1,1 +1,1 @@
-Welcome to the checkdigit wiki!
+📚 Welcome to the checkdigit wiki! 📚
