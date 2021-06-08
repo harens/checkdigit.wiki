@@ -1,1 +1,1 @@
-📚 Welcome to the checkdigit wiki! 📚
+📚 We've moved! Check out the new updated wiki [here](https://checkdigit.rtfd.io/). 📚
